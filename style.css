@@ -1,0 +1,226 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-image: url("file:///D:/Resume/Screenshot%202026-12-09%20113943.png");
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+
+    font-family: Arial, sans-serif;
+    color: white;
+    min-height: 100vh;
+}
+
+.container {
+    padding: 35px 60px;
+}
+
+/* Portfolio Heading */
+
+.portfolio-title {
+    margin-bottom: 25px;
+}
+
+.portfolio-title h2 {
+    font-size: 16px;
+    letter-spacing: 5px;
+    color: #C9A66B;
+    font-weight: normal;
+}
+
+/* Header */
+
+header {
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 42px;
+    letter-spacing: 2px;
+    margin-bottom: 10px;
+}
+
+header h3 {
+    font-size: 18px;
+    margin-bottom: 8px;
+}
+
+header p {
+    font-size: 14px;
+    margin-top: 8px;
+    color: #cccccc;
+}
+
+/* Links */
+
+a {
+    color: #C9A66B;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* About Me */
+
+.about {
+    background: rgba(0, 0, 0, 0.75);
+    padding: 25px;
+    border: 1px solid #555;
+    border-radius: 8px;
+    margin-bottom: 25px;
+    transition: 0.4s ease;
+}
+
+.about h2 {
+    color: #C9A66B;
+    margin-bottom: 15px;
+}
+
+.about p {
+    line-height: 1.7;
+    color: #dddddd;
+}
+
+/* Main Content */
+
+.content {
+    display: flex;
+    gap: 25px;
+    margin-bottom: 25px;
+    align-items: stretch;
+}
+
+/* Individual Boxes */
+
+.box {
+    flex: 1;
+    min-width: 0;
+    background: rgba(0, 0, 0, 0.75);
+    padding: 25px;
+    border: 1px solid #555;
+    border-radius: 8px;
+    transition: all 0.4s ease;
+}
+
+.box:hover {
+    transform: translateY(-10px) scale(1.02);
+    border-color: #C9A66B;
+    box-shadow: 0 10px 25px rgba(201, 166, 107, 0.25);
+    background: rgba(20, 20, 20, 0.95);
+}
+
+/* Box Headings */
+
+.box h2 {
+    color: #C9A66B;
+    font-size: 19px;
+    margin-bottom: 18px;
+    padding-bottom: 12px;
+    border-bottom: 1px solid #777;
+}
+
+.box h3 {
+    font-size: 16px;
+    margin-top: 12px;
+    margin-bottom: 8px;
+}
+
+.box p {
+    font-size: 14px;
+    line-height: 1.6;
+    color: #dddddd;
+    margin-bottom: 8px;
+}
+
+.box ul {
+    padding-left: 20px;
+}
+
+.box li {
+    font-size: 14px;
+    line-height: 1.8;
+    margin-bottom: 10px;
+    color: #dddddd;
+}
+
+.box hr {
+    border: none;
+    border-top: 1px solid #555;
+    margin: 18px 0;
+}
+
+/* Footer */
+
+footer {
+    background: rgba(0, 0, 0, 0.85);
+    padding: 25px;
+    border: 1px solid #555;
+    border-radius: 8px;
+    text-align: center;
+}
+
+footer h2 {
+    color: #C9A66B;
+    margin-bottom: 18px;
+    letter-spacing: 2px;
+}
+
+footer p {
+    display: inline-block;
+    margin: 10px 15px;
+    font-size: 14px;
+    color: #dddddd;
+}
+
+footer .copyright {
+    display: block;
+    color: #999999;
+    margin-top: 20px;
+}
+
+/* Responsive Design */
+
+@media (max-width: 900px) {
+
+    .container {
+        padding: 25px;
+    }
+
+    .content {
+        flex-wrap: wrap;
+    }
+
+    .box {
+        flex: 1 1 45%;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .content {
+        flex-direction: column;
+    }
+
+    .box {
+        width: 100%;
+    }
+
+    header h1 {
+        font-size: 32px;
+    }
+
+    footer p {
+        display: block;
+    }
+
+}
